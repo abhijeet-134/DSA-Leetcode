@@ -40,6 +40,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0050-powx-n](https://github.com/abhijeet-134/DSA-Leetcode/tree/main/0050-powx-n/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/abhijeet-134/DSA-Leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -172,4 +173,8 @@
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/abhijeet-134/DSA-Leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0239-sliding-window-maximum](https://github.com/abhijeet-134/DSA-Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0050-powx-n](https://github.com/abhijeet-134/DSA-Leetcode/tree/main/0050-powx-n/) | Medium |
 <!---LeetCode Topics End-->
