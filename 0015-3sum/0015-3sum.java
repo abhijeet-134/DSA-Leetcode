@@ -1,16 +1,15 @@
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
         List<List<Integer>> result = new ArrayList<>();
-
-        Arrays.sort(nums);
         int n = nums.length;
+        Arrays.sort(nums);
 
         for(int i=0; i<n; i++) {
-            int j=i+1;
+            int j = i+1;
             int k = n-1;
-
-            if(i > 0 && nums[i] == nums[i-1]) continue;
             
+            if(i > 0 && nums[i] == nums[i-1]) continue;
+
             while(j < k) {
                 int sum = nums[i] + nums[j] + nums[k];
 
