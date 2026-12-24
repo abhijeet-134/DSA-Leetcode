@@ -7,6 +7,7 @@ class Solution {
             if(freq == 0) {
                 ans = nums[i];
             }
+
             if(ans == nums[i]) {
                 freq++;
             }else {
