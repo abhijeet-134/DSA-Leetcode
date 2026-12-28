@@ -9,7 +9,7 @@ class Solution {
         while(start <= end) {
             int mid = start + (end - start) / 2;
 
-            int row = mid / cols;
+            int row = mid /cols;
             int col = mid % cols;
 
             if(matrix[row][col] == target) {
@@ -19,8 +19,7 @@ class Solution {
             }else {
                 end = mid -1;
             }
-
-        } 
-        return false;  
+        }
+        return false;
     }
 }
